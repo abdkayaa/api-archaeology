@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "api-archaeology"
+version = "0.1.0"
+description = "Map undocumented HTTP APIs from a HAR capture, then call them with a client that can stop."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Abdulhamid Kaya" }]
+keywords = ["har", "api", "reverse-engineering", "http", "automation"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.scripts]
+harvest = "harvest.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["harvest*"]
