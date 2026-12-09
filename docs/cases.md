@@ -1,6 +1,6 @@
-# Scenarios
+# Where it was used
 
-Three test scenarios. Hosts, endpoint names, selectors,
+Three real projects. Hosts, endpoint names, selectors,
 credentials and customer data are removed. What remains is the shape of the
 problem and the mechanics that made it hold.
 

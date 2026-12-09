@@ -1,7 +1,7 @@
 # api-archaeology
 
 Method notes and a small toolkit for mapping undocumented HTTP APIs from a HAR
-capture. Built from test scenarios where the only documentation was the network tab.
+capture. Built on real projects where the only documentation was the network tab.
 
 Most integrations start with a spec. The interesting ones start with a capture:
 you perform the flow once, in a browser you control, then reconstruct the
@@ -53,10 +53,10 @@ flowchart LR
   E --> B
 ```
 
-## Scenarios
+## Where it was used
 
-Three test scenarios, with the interesting parts kept and the identity
-removed. Full write-ups: [`docs/scenarios.md`](docs/scenarios.md).
+Three real projects, with the interesting parts kept and the identity
+removed. Full write-ups: [`docs/cases.md`](docs/cases.md).
 
 | Context | Constraint | Outcome |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ harvest/
   cli.py       # python -m harvest
 docs/
   method.md    # the five phases, stop conditions, failure policy
-  scenarios.md
+  cases.md
 examples/
   sample.har
 tests/
